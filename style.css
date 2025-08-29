@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #9A3F3F;
+}
+
+.title{
+    background-color: #C1856D;
+    height: 3rem;
+    width: 100vw;
+    text-align: center;
+    color: #322126;
+}
+
+.tasks{
+    display: flex;
+    justify-content: center;
+    background-color: #3f382c;
+    padding: 1.5rem;
+    margin-top: 4rem;
+    height: 500px;
+    width: 800px;
+}
+
+.pending, .completed{
+    padding: 1rem;
+    color: #1C352D;
+    background-color: #E6CFA9;
+    width: 350px;
+    border-radius: 20px;
+}
+
+
+
+#h_pending, #h_completed{
+    font-size: xx-large;
+    text-decoration: underline;
+    text-decoration-color: #1C352D;
+    text-align: center;
+}
+
+.pending{
+    margin-right: 3rem;
+}
+
+.buttons-cont{
+    display: flex;
+}
+
+.buttons{
+    margin: 5rem 2rem 0rem 2rem;
+    padding: 1rem 2rem 1rem 2rem;
+    background-color: #3f382c;
+    color: #E6CFA9;
+    font-size: x-large;
+    border-radius: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    word-spacing: 7px;
+    cursor: pointer;
+}
+
+.pending div, .completed div{
+    color: #1C352D;
+    font-size: x-large;
+    margin-top: 2rem;
+    height: fit-content;
+    width: fit-content;
+    text-align: start;
+    font-family: cursive;
+}
+
+.pending input, .completed input{
+    height: 20px;
+    width: 20px;
+}
+
